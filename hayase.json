@@ -1,0 +1,38 @@
+{
+  "id": "tay-custom-extension",
+  "name": "Tay's Anime Library",
+  "version": "1.0.0",
+  "description": "A custom, safe, legal Hayase extension created for Tay. Supports custom metadata, artwork, and personal library organization.",
+  "author": "Tay",
+  "icon": "https://raw.githubusercontent.com/hayase-app/extension-template/main/icon.png",
+
+  "entry": "index.js",
+
+  "targets": {
+    "metadata": true,
+    "subtitles": true,
+    "torrent": false
+  },
+
+  "metadata": {
+    "search": {
+      "url": "https://example.com/api/search?q={query}",
+      "method": "GET"
+    },
+    "details": {
+      "url": "https://example.com/api/details?id={id}",
+      "method": "GET"
+    },
+    "artwork": {
+      "url": "https://example.com/api/artwork?id={id}",
+      "method": "GET"
+    }
+  },
+
+  "subtitles": {
+    "fetch": {
+      "url": "https://example.com/api/subtitles?id={id}",
+      "method": "GET"
+    }
+  }
+}
